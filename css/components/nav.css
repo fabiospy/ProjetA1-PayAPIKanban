@@ -1,0 +1,56 @@
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.navigation {
+  display: none; 
+}
+
+.change-page {
+  text-decoration: none;
+  display: flex;
+  color: #36536B;
+  opacity: 70%;
+}
+
+@media screen and (width > 768px) {
+  .navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+  }
+  header {
+    width: 100%;
+    padding: 20%;
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+  
+  .menuburger {
+    display: none;
+  }
+
+  header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+    .change-page {
+    gap: 20px;
+  }
+}
+@media screen and (width > 1100px) {
+  .navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+  }
+  .change-page {
+    gap: 20px;
+  }
+}
